@@ -44,7 +44,7 @@ h2{font-size:clamp(3rem,5vw,4.5rem);line-height:.95}.grid{gap:28px;margin-top:36
 html:not(.dark) .hero h1{color:#000}
 .hero h1{margin-top:0;font-size:min(8.2vw,6.65rem);line-height:1.05}
 .surname{color:inherit;display:inline-block;font-size:1em;line-height:1.08;vertical-align:top;margin-top:.1em;transform:rotate(-3deg);transform-origin:center}
-#contact h2{font-size:clamp(2.75rem,7vw,6rem);line-height:1.24}
+#contact h2{font-size:clamp(2.25rem,4vw,3.5rem);line-height:1.24}
 .art strong{letter-spacing:-.048em}
 .art.task .ty-logo{width:clamp(80px,12vw,150px);margin-inline:-4.2% -7%;clip-path:inset(32% 30% 32% 30%)}
 .art.task{gap:1.8%}
