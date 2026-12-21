@@ -46,8 +46,8 @@ html:not(.dark) .hero h1{color:#000}
 .surname{color:inherit;display:inline-block;font-size:1em;line-height:1.08;vertical-align:top;margin-top:.1em;transform:rotate(-3deg);transform-origin:center}
 #contact h2{font-size:clamp(2.25rem,4vw,3.5rem);line-height:1.24}
 .art strong{letter-spacing:-.048em}
-.art.task .ty-logo{width:28%;flex:none;margin-inline:-8.9%;clip-path:inset(32% 30% 32% 30%)}
-.art.task{gap:9%}
+.art.task .ty-logo{width:22.5%;flex:none;margin-inline:-3.75%;clip-path:inset(16.6667% round 14%)}
+.art.task{gap:4%}
 .art:hover strong,.art:hover .project-logo{transform:scale(1.035)}
 @media(max-width:760px){
   header{height:64px}
